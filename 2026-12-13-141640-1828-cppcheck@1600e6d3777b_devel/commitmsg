@@ -1,0 +1,1 @@
+ev-backends-manager: avoid deprecated g_module_build_path
