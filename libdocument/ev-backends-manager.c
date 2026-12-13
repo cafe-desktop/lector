@@ -230,7 +230,7 @@ ev_backends_manager_get_document (const gchar *mime_type)
 	if (!info->module) {
 		gchar *path;
 
-		path = g_module_build_path (backends_dir(), info->module_name);
+		path = g_build_filename (backends_dir(), info->module_name, NULL);
 		info->module = G_TYPE_MODULE (ev_module_new (path, info->resident));
 		g_free (path);
 	}
